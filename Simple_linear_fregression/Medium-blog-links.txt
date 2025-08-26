@@ -1,0 +1,11 @@
+https://medium.com/@franksagie1/from-sdlc-to-mdlc-how-ai-has-changed-how-we-build-software-586676358f20
+
+https://www.geeksforgeeks.org/machine-learning/assumptions-of-linear-regression/
+
+https://medium.com/@novus_afk/linear-regression-an-overview-13d37a6bc4dd
+
+https://medium.com/@pp1222001/simple-linear-regression-mathematical-formulation-coding-from-scratch-c6a175219524
+
+https://induraj2020.medium.com/which-metrics-in-regression-matter-the-most-mse-rmse-mae-r2-adj-r2-advantages-disadvantages-55740cb873ec
+
+https://medium.com/@vantakulasatyakiran/why-mae-cant-be-used-as-loss-function-in-machine-learning-3d517288d7b0

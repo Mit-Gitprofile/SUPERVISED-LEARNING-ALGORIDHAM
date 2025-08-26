@@ -1,0 +1,5 @@
+https://medium.com/analytics-vidhya/mastering-multiple-linear-regression-unlocking-the-power-of-predictive-modeling-de56fab1c965
+
+https://medium.com/@bhanu0925/deriving-normal-equation-for-multiple-linear-regression-85241965ee3b
+
+https://medium.com/analytics-vidhya/r-squared-and-adjusted-r-squared-408aaca84fd5
